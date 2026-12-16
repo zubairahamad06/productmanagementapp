@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <header class="topbar">
+            <h2>User Dashboard</h2>
+            <a href="index.html" class="back-btn">← Home</a>
+        </header>
+
+        <main class="content">
+
+            <section class="table-card">
+
+                <div class="table-heading">
+                    <div>
+                        <h2>Available Products</h2>
+                        <p>View the products added by the Admin.</p>
+                    </div>
+
+                    <span class="count-badge" id="productCount">
+                        0 Products
+                    </span>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>S.No</th>
+                                <th>Product ID</th>
+                                <th>Product Name</th>
+                                <th>Quantity</th>
+                                <th>Price</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="userProductList">
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="readonly-note">
+                    <span>ⓘ</span>
+                    This is a read-only dashboard. Product changes can
+                    only be made through the Admin Portal.
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
